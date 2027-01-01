@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sujal Salunkhe — AI/ML Engineer &amp; Builder</title>
+  <meta name="claude:search" content="A personal portfolio site for an AI/ML student and builder, with a scroll-driven mountain climb timeline, project case studies, event photos, certificates and a draggable physics chamber of skills. Dark, copper-accented design.">
+  <meta name="description" content="Portfolio of Sujal Salunkhe — B.Tech AI & ML student at DYP-ATU Kolhapur, AWS Student Builder Group founder, state-level cricketer, and aspiring startup founder.">
+  <meta name="theme-color" content="#0A0B0D">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0B0D'/%3E%3Cpath d='M5 24L13.5 9l5.5 9.5 3-4.5L27 24z' fill='none' stroke='%23F06D2F' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='13.5' cy='9' r='2' fill='%23E8B17A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Subtle tactile grain texture -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Fixed Navigation -->
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="Sujal Salunkhe home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Sujal Salunkhe</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#climb">Journey</a>
+      <a href="#wins">Achievements</a>
+      <a href="#events">Events</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Fixed Alpine Elevation Trail (scroll progress) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F06D2F"/><stop offset=".5" stop-color="#E8B17A"/><stop offset="1" stop-color="#5b9bd5"/></linearGradient></defs></svg>
+  <svg id="trail" data-all viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true">
+    <path class="trail-bg" pathLength="1" d="M2 100L8 82 3 66 7 47 2 31 8 14 5 0"/>
+    <path class="draw trail-fg" pathLength="1" d="M2 100L8 82 3 66 7 47 2 31 8 14 5 0"/>
+  </svg>
+
+  <main>
+    <!-- HERO -->
+    <section id="top" class="hx">
+      <canvas id="land" aria-hidden="true"></canvas>
+      <div class="hx-in">
+        <div class="hx-text">
+          <p class="hx-pills mono"><span>B.Tech AI &amp; ML · Developer</span><span class="cool">Aspiring founder</span></p>
+          <h1>Sujal<br>Salunkhe</h1>
+          <div class="hx-rule"></div>
+          <p class="hx-lead">AI &amp; ML student at DYP-ATU, Kolhapur, and founder of the AWS Student Builder Group there. I build real projects, play cricket and climb mountains.</p>
+          <div class="hx-actions">
+            <a class="btn btn-primary" href="#projects">Explore work ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/sujalsalunkhe158" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/sujal-salunkhe212121" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+          <ul class="hx-chips mono"><li>AI / ML</li><li>Cloud · AWS</li><li>Cricket</li><li>Trekking</li></ul>
+        </div>
+        <div class="hx-art">
+          <button type="button" class="hx-sun" aria-pressed="false" aria-label="Switch between sunset and night sky">
+            <img src="assets/summit.jpg" alt="">
+          </button>
+          <div class="hx-photo"><img id="me" src="assets/portrait.jpg" alt="Portrait of Sujal Salunkhe"></div>
+          <p class="hx-tag mono">Kolhapur, India · 16.70° N</p>
+          <p class="hx-hint mono">Tap the sky</p>
+        </div>
+      </div>
+    </section>
+    <script>
+      document.querySelector('.hx-sun').addEventListener('click', function () {
+        const night = this.closest('.hx').classList.toggle('night');
+        this.setAttribute('aria-pressed', night);
+      });
+    </script>
+
+    <!-- ABOUT -->
+    <section id="about" class="about" data-s>
+      <svg id="rings" viewBox="0 0 200 200" aria-hidden="true"></svg>
+      <div class="section-meta mono"><span class="index">01</span><span>About me</span></div>
+      <h2>A curious mind. <em>An ambitious journey.</em></h2>
+      <div class="about-copy"><p>I'm Sujal Salunkhe, an Artificial Intelligence and Machine Learning student at Dr. D. Y. Patil Agriculture and Technical University, Maharashtra.</p><p>But there's more to me than my degree or the technologies I work with. I'm someone who is constantly curious about the world, fascinated by new possibilities and always looking for experiences that help me grow.</p><p>My journey has been shaped by different interests — technology, sports, travel, leadership and the people I've met along the way. I enjoy stepping into unfamiliar situations, learning something new and challenging myself to see things from a different perspective.</p><p>Being a state-level cricketer has taught me the importance of discipline, patience, teamwork and staying composed under pressure. Taking the initiative to build the AWS Student Builder Group at my college has given me the opportunity to connect people, bring ideas together and create a community where students can learn and grow.</p><p>I believe life should be about more than following a predefined path. I want to explore, experiment, meet interesting people, take meaningful risks and build something that matters. My long-term ambition is to become an entrepreneur and create solutions that address real-world problems.</p><p>I'm still figuring things out, learning through experiences and building my own direction — one step, one idea and one adventure at a time.</p></div>
+    </section>
+
+    <section id="approach" class="about">
+      <div class="section-meta mono"><span class="index">02</span><span>My approach</span></div>
+      <h2>How I <em>see things.</em></h2>
+      <ul class="cards"><li><h3>Stay curious</h3><p>Never stop asking questions or exploring possibilities.</p></li><li><h3>Understand deeply</h3><p>Look beyond the obvious before making decisions.</p></li><li><h3>Take initiative</h3><p>Don't wait for opportunities; create them.</p></li><li><h3>Learn through experience</h3><p>Treat challenges and mistakes as lessons.</p></li><li><h3>Grow together</h3><p>Value people, teamwork and different perspectives.</p></li><li><h3>Think long-term</h3><p>Focus on meaningful progress over quick recognition.</p></li></ul>
+    </section>
+
+    <section id="beyond" class="about">
+      <div class="section-meta mono"><span class="index">03</span><span>Beyond coding</span></div>
+      <h2>The world <em>outside the screen.</em></h2>
+      <div class="about-copy"><p>I don't want my life to revolve around a screen. Some of my best lessons come from experiences outside classrooms and technology.</p></div>
+      <ul class="cards">
+        <li class="wide"><h3>Travel &amp; Exploration</h3><p>Mountains, unfamiliar roads, new places and unexpected experiences — travelling gives me a different perspective on life. I enjoy discovering places, stepping outside my comfort zone and collecting memories along the way.</p><h4>Travel highlights</h4><ul><li>Mountain adventures and trekking experiences.</li><li>Exploring new destinations and discovering different cultures.</li><li>Road journeys, spontaneous plans and unforgettable landscapes.</li><li>Finding inspiration away from everyday routines.</li></ul></li>
+        <li><h3>Cricket</h3><p>A state-level cricketer. The game has shaped my discipline, resilience, teamwork and competitive mindset.</p></li>
+        <li><h3>Community &amp; People</h3><p>Building connections, meeting ambitious people and creating opportunities for others to learn and grow.</p></li>
+        <li><h3>Entrepreneurship</h3><p>Dreaming beyond ideas — working towards building something meaningful that solves real problems.</p></li>
+      </ul>
+    </section>
+
+    <!-- MOUNTAIN JOURNEY -->
+    <section id="climb" class="climb" aria-label="Journey timeline">
+      <div class="view">
+        <svg id="mt" role="img" aria-label="A climber walking from the 2025 base camp towards a 2029 summit hidden in cloud"></svg>
+        <div class="climb-hud mono" aria-hidden="true">
+          <span id="hud-alt">ALT 2,025M</span>
+          <span class="hud-bar"><span id="hud-fill"></span></span>
+          <span>SUMMIT 2029</span>
+        </div>
+        <div class="notes">
+          <div>
+            <span class="note-tag mono">Camp 01 · Base Camp</span>
+            <h3>Base camp, 2025</h3>
+            <p>I start my B.Tech in AI and ML at DYP-ATU, Kolhapur.</p>
+          </div>
+          <div>
+            <span class="note-tag mono">Camp 02 · Craft</span>
+            <h3>Project camp</h3>
+            <p>KrishiMitra AI, AURION, AegisVision, Question Bank Pattern Generator and CiviSense.</p>
+          </div>
+          <div>
+            <span class="note-tag mono">Camp 03 · Leadership</span>
+            <h3>AWS camp</h3>
+            <p>I founded and captain the AWS Student Builder Group at DYP-ATU: around 120 members, 18 in the core team.</p>
+          </div>
+          <div>
+            <span class="note-tag mono">Camp 04 · Present</span>
+            <h3>Where I am now</h3>
+            <p>Still studying, still building. Everything above this point is unclimbed.</p>
+          </div>
+          <div class="end">
+            <span class="note-tag mono">Horizon · 2029</span>
+            <h3>The summit isn’t the destination. It’s the <em>next beginning.</em></h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS: STARTUP X -->
+    <section id="wins" class="metric-section" data-s>
+      <div class="section-meta mono">
+        <span class="index">04</span>
+        <span>Milestone · National Hackathon</span>
+      </div>
+      <div class="metric-header">
+        <div class="big-wrap">
+          <span class="big-prefix mono">TOP</span>
+          <div class="big" data-n="65">65</div>
+        </div>
+        <div class="metric-copy">
+          <p class="metric-lead">Our team qualified among the <strong>top 65</strong> of about <strong>3,951 registered teams</strong> in the national-level Startup X hackathon.</p>
+          <p class="metric-ratio mono">1.6% selection · 3,951 dots rendered</p>
+        </div>
+      </div>
+      <canvas class="dots" data-t="3951" data-k="65" aria-hidden="true"></canvas>
+    </section>
+
+    <!-- ACHIEVEMENTS: AWS -->
+    <section id="aws" class="metric-section aws-section" data-s>
+      <div class="section-meta mono">
+        <span class="index">05</span>
+        <span>Community · Leadership</span>
+      </div>
+      <div class="aws-grid">
+        <div>
+          <h2>A team of<br><em>my own.</em></h2>
+          <p class="metric-lead">I founded and captain the AWS Student Builder Group at DYP-ATU: around <strong>120 members</strong>, including a <strong>core team of 18</strong>.</p>
+          <div class="mini-stats">
+            <div><span class="mini-val" data-n="120">120</span><span class="mini-lbl mono">Members</span></div>
+            <div><span class="mini-val accent" data-n="18">18</span><span class="mini-lbl mono">Core team</span></div>
+          </div>
+        </div>
+        <div class="dots-frame">
+          <canvas class="dots" data-t="120" data-k="18" aria-hidden="true"></canvas>
+          <div class="dots-legend mono">
+            <span><i class="swatch accent"></i>Core team (18)</span>
+            <span><i class="swatch muted"></i>Members (120)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="events">
+      <h2>Events I’ve attended</h2>
+      <div id="events-list"></div>
+    </section>
+
+    <section id="certificates" class="certificates">
+      <h2>Certificates</h2>
+      <div id="certs-list"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+      <div class="section-meta mono">
+        <span class="index">06</span>
+        <span>Selected Work</span>
+      </div>
+      <div class="section-head">
+        <h2>Stops on<br>the <em>way.</em></h2>
+        <p class="section-sub">Click any expedition to inspect the architecture, role, stack, and full case study.</p>
+      </div>
+      <div id="list" class="project-list"></div>
+    </section>
+
+    <!-- SKILLS: INTERACTIVE MOTION PHYSICS ARENA -->
+    <section id="skills" class="skills-section" data-s>
+      <div class="section-meta mono">
+        <span class="index">07</span>
+        <span>Toolkit · Interactive Physics</span>
+      </div>
+      <div class="section-head skills-head">
+        <div>
+          <h2>What I<br><em>carry.</em></h2>
+          <p class="section-sub">Grab, fling, bounce, or click any skill inside the chamber to see where I’ve put it to work.</p>
+        </div>
+
+        <div class="physics-controls" role="toolbar" aria-label="Skill physics controls">
+          <div class="mode-group" role="group" aria-label="Physics mode">
+            <button type="button" class="mode-btn is-active" data-mode="gravity" aria-pressed="true">Gravity</button>
+            <button type="button" class="mode-btn" data-mode="zerog" aria-pressed="false">Zero-G</button>
+            <button type="button" class="mode-btn" data-mode="magnet" aria-pressed="false">Cluster</button>
+          </div>
+          <button type="button" class="action-btn" id="btn-shake" title="Launch all skills upward">Shake</button>
+          <button type="button" class="action-btn" id="btn-drop" title="Reset and drop all skills">Reset</button>
+        </div>
+      </div>
+
+      <div class="arena-shell">
+        <div class="arena-bar mono">
+          <span id="arena-status">19 BODIES · GRAVITY · DRAG, FLING OR CLICK</span>
+          <div class="cat-legend" aria-hidden="true">
+            <span><i class="dot-lang"></i>Lang</span>
+            <span><i class="dot-ai"></i>AI/ML</span>
+            <span><i class="dot-web"></i>Web</span>
+            <span><i class="dot-backend"></i>Backend</span>
+            <span><i class="dot-tools"></i>Tools</span>
+          </div>
+        </div>
+
+        <div id="skills-arena" class="skills-arena" aria-label="Interactive physics skills chamber">
+          <!-- Skill physics bodies injected by js/physics.js -->
+          <div class="arena-watermark" aria-hidden="true">THROW ME</div>
+        </div>
+
+        <div class="skill-readout" id="skill-readout" aria-live="polite">
+          <div class="readout-main">
+            <span class="readout-label mono" id="used-label">Selected skill</span>
+            <p id="used">Click a skill chip to illuminate where it appears across my projects.</p>
+          </div>
+          <div class="readout-links" id="used-projects"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact" data-s>
+      <div class="section-meta mono">
+        <span class="index">08</span>
+        <span>Next Summit</span>
+      </div>
+      <h2>The summit is<br>still <em>ahead.</em></h2>
+      <p class="contact-sub">Have a hard problem, a hackathon idea, or something bold worth building? Let’s talk.</p>
+      <a class="cta" id="cta" href="https://github.com/sujalsalunkhe158">
+        <span>Let’s build something.</span>
+        <span class="cta-arrow" aria-hidden="true">↗</span>
+      </a>
+      <div id="links" class="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer mono">
+    <span>© <span id="year"></span> Sujal Salunkhe</span>
+    <span>Built from Kolhapur · Always climbing</span>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top">
+      <span class="dialog-meta mono" id="dialog-meta"></span>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Close project details">Close ✕</button>
+      </form>
+    </div>
+    <div id="story"></div>
+    <div class="dialog-nav">
+      <button type="button" id="prev-project" class="dialog-step">← Previous</button>
+      <button type="button" id="next-project" class="dialog-step">Next →</button>
+    </div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/mountain.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
